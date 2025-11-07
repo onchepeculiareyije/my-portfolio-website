@@ -1,0 +1,49 @@
+body {
+  font-family: 'poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.nav {
+  background-color: #0d6efd;
+}
+
+.nav a.nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+
+#home {
+  background-image: url("https://assets/images/IMG-20251011-WA0010.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+#about img {
+  border-radius: 15px;
+}
+#peculiar {
+  background-color: lightgray;
+  color: black;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#contact input, #contact textarea {
+  border-radius: 10px;
+}
+.projects-card {
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  background: lightgray;
+  color: black;
+
+}
+footer {
+  text-align: center;
+  background-color: lightgrey;
+}
+
+
+

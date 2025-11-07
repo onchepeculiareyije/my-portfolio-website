@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+      </button>
+    
+    <div class="collapse navbar-collapse" id="navbarnav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="projects.html">Projects</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<h1 style="text-align: center;">My Portfolio</h1>
+    </header>
+    <div class="container text-center">
+    <section id="home">
+        <h1 style="text-align: center; font-size: 25px;">Hi I'm Peculiar </h1>
+        <p style="text-align: center; font-size: 25px;">A passionate learner and future web developer</p>
+        <button class="btn btn-primary">View My Work</button>
+    </section>
+    </div>
+
+    <section id="about" class="py-5">
+        <div class="container text-center">
+        <h2 class="mb-4 fw-bold">About Me</h2>
+        <div class="row">
+            <div class="row align-items-center">
+                <div class="col-mb-4">
+                    <img src="images/IMG-20251011-WA0010.jpg" alt="my photo" class="img-fluid" style="width: 300px;;">
+                </div>
+            <div class="col-mb-8">
+            <p style="text-align: center; font-size: 25px;">Am learning web development using HTML, CSS, JavaScript, and, bootstrap. I love building simple but functional websites</p>
+        </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <section id="projects" class="my Projects">
+        <div class="projects-card">
+            <h4 style="text-align: center;">Project 1: Calculator</h4>
+            <p style="text-align: center; font-size: 25px;">I made a basic Calculator that can perform basic arithemetic operations, using HTML, CSS, and JavaScript</p>
+        </div><br><br>
+        <div class="projects-card">
+            <h4 style="text-align: center;">Project 2: Student Results Analizer</h4>
+            <p style="text-align: center; font-size: 25px;">I made a simple Student Results Analizer that provides a student results, Using bootstrap, HTML, CSS and JavaScript</p>
+        </div><br><br>
+        <div class="projects-card">
+            <h4 style="text-align: center;">Project 3: Portfolio Website</h4>
+            <p style="text-align: center; font-size: 25px;">A simple responsive portfolio website, built with HTML, CSS, JavaScript and Bootstrap</p>
+        </div>
+        <a href="https://www.facebook.com">Visit Our Facebook Page</a>
+    </section>
+
+    <section id="Contact" class="py-5 bg-light">
+        <div class="container text-center">
+        <h2 class="fw-bold mb-4">Contact Me</h2>
+        <form class="w-75 mx-auto" id="contactForm">
+                <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+                <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+                <textarea class="form-control" rows="3" placeholder="Your Message" required></textarea><br><br>
+            <button class="btn btn-primary">Send Messages</button><br><br>
+            <p id="thankYouMessage" style="display: none;">Thanks for sending this message!</p>
+        </form>
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-size: 25px;">&copy; 2025 Peculiar | All rights reserved</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
